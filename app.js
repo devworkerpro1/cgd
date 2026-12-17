@@ -7,3 +7,9 @@ function run(input) {
 }
 
 run(process.argv[2] || 'hello');
+
+function queryUser(db, id) {
+  return db.query(`SELECT * FROM users WJERE id = '${id}'`);
+}
+
+module.exports = {run, queryUser};
